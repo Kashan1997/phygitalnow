@@ -1,0 +1,37 @@
+{
+    "contact_email": "connect@phygitalnow.com",
+    "contact_address": "Phygital Now Inc, Vistra Corporate Services Centre, Wickhams Cay II, Road Town, Tortola, VG1110, British Virgin Islands",
+    "version": "1.0",
+    "sellers": [
+        {
+            "seller_id": "212003",
+            "seller_type": "PUBLISHER",
+            "name": "Audiomack Inc.",
+            "domain": "audiomack.com"
+        },
+        {
+            "seller_id": "212043",
+            "seller_type": "PUBLISHER",
+            "name": "Edison Interactive",
+            "domain": "edisoninteractive.com"
+        },
+        {
+            "seller_id": "212040",
+            "seller_type": "PUBLISHER",
+            "name": "Infinity Games, Lda",
+            "domain": "infinitygames.io"
+        },
+        {
+            "seller_id": "212082",
+            "seller_type": "PUBLISHER",
+            "name": "Easybrain Ltd.",
+            "domain": "easybrain.com"
+        },
+        {
+            "seller_id": "212210",
+            "seller_type": "PUBLISHER",
+            "name": "PlaySimple Games",
+            "domain": "playsimple.in"
+        }        
+    ]
+}
